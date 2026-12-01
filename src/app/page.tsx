@@ -3,7 +3,6 @@ import { Hero } from "@/components/Hero";
 import { Capabilities } from "@/components/Capabilities";
 import { Work } from "@/components/Work";
 import { Mission } from "@/components/Mission";
-import { Industries } from "@/components/Industries";
 import { Process } from "@/components/Process";
 import { Areas } from "@/components/Areas";
 import { Quote } from "@/components/Quote";
@@ -17,7 +16,6 @@ export default function Home() {
       <main id="main">
         <Hero />
         <Capabilities />
-        <Industries />
         <Mission />
         <Work />
         <Process />
