@@ -1,0 +1,35 @@
+{
+  "hero": {
+    "src": "/hero.jpg",
+    "alt": "A RedHawk Fab welder laying a bead on a steel frame",
+    "position": "68% 50%"
+  },
+  "work": [
+    { "src": "/gallery/124ac121-3bfa-4cc6-b768-7953d9d7aba0-1-105-c.jpeg", "alt": "RedHawk Fab shop fabrication work", "position": "50% 50%" },
+    { "src": "/gallery/202c75f8-804a-48cc-a6b6-a41a9dd5c1da-1-105-c.jpeg", "alt": "RedHawk Fab welding and fabrication work", "position": "50% 50%" },
+    { "src": "/gallery/56eb76cd-9adb-4a7c-863f-c69c50615c08-1-105-c.jpeg", "alt": "RedHawk Fab fabricated metal work", "position": "50% 50%" },
+    { "src": "/gallery/8cd1b0b8-5ee6-4a25-9186-a8fec341dccb-1-105-c.jpeg", "alt": "RedHawk Fab welding work", "position": "50% 50%" },
+    { "src": "/gallery/97153d77-8019-452a-944c-49ee619e80d7-1-105-c.jpeg", "alt": "RedHawk Fab fabrication project", "position": "50% 50%" },
+    { "src": "/gallery/983fee6d-9c21-43d8-968e-c05e693aa88e-1-105-c.jpeg", "alt": "RedHawk Fab metal fabrication", "position": "50% 50%" },
+    { "src": "/gallery/9cf87c3d-d842-406a-a861-b8a90b32743d-1-105-c.jpeg", "alt": "RedHawk Fab shop project", "position": "50% 50%" },
+    { "src": "/gallery/a7a3e6cd-81b6-4810-ba5c-7f33c4a96342-1-105-c.jpeg", "alt": "RedHawk Fab welding project", "position": "50% 50%" },
+    { "src": "/gallery/b20569f3-a7ea-4d26-b6bb-6b33d514aaf2-1-105-c.jpeg", "alt": "RedHawk Fab fabricated metal assembly", "position": "50% 50%" },
+    { "src": "/gallery/d3ba1eb7-b4b1-4430-90dd-378ce34f732d-1-105-c.jpeg", "alt": "RedHawk Fab welding and fabrication", "position": "50% 50%" },
+    { "src": "/gallery/img-2648.jpeg", "alt": "RedHawk Fab shop fabrication work", "position": "50% 50%" }
+  ],
+  "about": {
+    "src": "/portrait.jpg",
+    "alt": "RedHawk Fab welder at the bench, arc lit",
+    "position": "50% 50%"
+  },
+  "industries": [
+    { "src": "/industries/automation.jpg", "alt": "Automation fabrication work", "position": "50% 50%" },
+    { "src": "/industries/energy.jpg", "alt": "Energy fabrication work", "position": "50% 50%" },
+    { "src": "/industries/industrial.jpg", "alt": "Industrial fabrication work", "position": "50% 50%" },
+    { "src": "/industries/prototype.jpg", "alt": "Prototype fabrication work", "position": "50% 50%" },
+    { "src": "/industries/agriculture.jpg", "alt": "Agricultural fabrication work", "position": "50% 50%" },
+    { "src": "/industries/rd.jpg", "alt": "Research and development fabrication work", "position": "50% 50%" }
+  ],
+  "areas": { "src": "/band-workshop.jpg", "alt": "RedHawk Fab workshop", "position": "50% 50%" },
+  "serviceAreas": { "src": "/band-sparks.jpg", "alt": "RedHawk Fab welding sparks", "position": "50% 50%" }
+}
