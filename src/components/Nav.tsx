@@ -7,8 +7,8 @@ import { text } from "@/content";
 
 const NAV = [
   { href: "/#capabilities", label: "Capabilities" },
-  { href: "/#work", label: "Work" },
   { href: "/#industries", label: "Industries" },
+  { href: "/#work", label: "Work" },
   { href: "/#process", label: "Process" },
   { href: "/service-areas", label: "Areas" },
   { href: "/#contact", label: "Contact" },

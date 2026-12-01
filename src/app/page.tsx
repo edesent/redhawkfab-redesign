@@ -17,9 +17,9 @@ export default function Home() {
       <main id="main">
         <Hero />
         <Capabilities />
-        <Work />
-        <Mission />
         <Industries />
+        <Mission />
+        <Work />
         <Process />
         <Areas />
         <Quote />
