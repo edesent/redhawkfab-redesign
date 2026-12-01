@@ -5,6 +5,7 @@ import { useState } from "react";
 
 const PhotoManager = dynamic(() => import("./PhotoManager"), { ssr: false });
 
+/** Photo tools launch only after the owner session is checked. */
 /** A small, separate launch point so photo management stays available on /edit
  * without changing the established text-editor workflow. */
 export function PhotoControls() {
