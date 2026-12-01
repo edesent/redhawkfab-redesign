@@ -22,7 +22,7 @@ export function Footer() {
             <p className="mt-2 text-steel-300">{SITE.addressDisplay}</p>
             <p className="label mt-8 mb-3">Site</p>
             <ul className="grid grid-cols-2 gap-y-2 text-steel-300">
-              {[["/#capabilities", "Capabilities"], ["/#work", "Work"], ["/#industries", "Industries"], ["/#process", "Process"], ["/#about", "About"], ["/service-areas", "Service areas"], ["/#quote", "Request a quote"]].map(([h, l]) => (
+              {[["/#capabilities", "Capabilities"], ["/#work", "Work"], ["/#process", "Process"], ["/#about", "About"], ["/service-areas", "Service areas"], ["/#quote", "Request a quote"]].map(([h, l]) => (
                 <li key={h}><Link href={h} className="hover:text-white">{l}</Link></li>
               ))}
             </ul>
