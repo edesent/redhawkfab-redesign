@@ -3,47 +3,47 @@
     "cta": "Request a Quote"
   },
   "hero": {
-    "eyebrow": "Welding & Fabrication",
+    "eyebrow": "Fabrication",
     "eyebrowPlace": "— Port Huron, MI",
     "headline": "Built to print.",
     "headlineAccent": "Delivered on time.",
-    "lede": "Precision welding and fabrication for automation, energy, industrial and agricultural work. Send us a print or a CAD file and we’ll come back with a quote and a lead time.",
+    "lede": "At RedHawk Fab we specialize in being FAST, ACCURATE & BOLD. Send us a print or a CAD file and we’ll come back with a quote and a lead time within 48 hours.",
     "ctaQuote": "Request a Quote",
     "ctaWork": "See the Work",
     "call": "or call",
     "ticker": [
-      "Precision parts",
-      "Weldments",
-      "Frames",
-      "Prototypes",
+      "automotive",
+      "energy",
+      "agriculture",
+      "tech",
       "R&D builds",
-      "Production runs",
-      "Built to print",
-      "On time",
-      "Port Huron, MI"
+      "maritime",
+      "areospace",
+      "defense",
+      "industrial"
     ]
   },
   "capabilities": {
     "eyebrow": "Capabilities",
     "title": "What we",
-    "titleAccent": "build",
-    "lede": "Welding and fabrication done to the drawing. Every job starts with your print and ends with a part that matches it — on the date we quoted.",
+    "titleAccent": "build.",
+    "lede": "We don’t just build heavy plate bases. Every month, we deliver hundreds of precision aluminum parts, watertight naval components, and structural frame tooling for the automotive sector. From industrial platforms and runway lines for the Big 3 to iterative R&D prototypes and space-saving energy systems, we Fabricate solutions built to Perform—and our support continues long after delivery to ensure every part is done right.",
     "items": [
       {
-        "name": "Welding",
-        "blurb": "Clean, consistent welds on structural and precision work — from a single piece to a production run."
+        "name": "Estimating",
+        "blurb": "From a PDF print to CAD files. Our first steps start here, Including getting to know our customers to find out how to better serve them."
+      },
+      {
+        "name": "Processing",
+        "blurb": "Materials being cut, burned Pre-Machined and organized to your print."
       },
       {
         "name": "Fabrication",
-        "blurb": "Frames, weldments, brackets and assemblies cut, formed and built to your print."
+        "blurb": "Jobs fit with accuracy and welded with quality by operators that are masters of their craft."
       },
       {
-        "name": "Prototypes & R&D",
-        "blurb": "One-offs and first articles turned around fast, with the fit and finish of a finished part."
-      },
-      {
-        "name": "Production Parts",
-        "blurb": "Repeatable precision parts, quoted with a real lead time and delivered when we said."
+        "name": "fINAL INSPECTION",
+        "blurb": "First articles turned around fast, with the fit and finish of a Precision finished part. Ensured and verified By our AWS CWI."
       }
     ]
   },
@@ -130,7 +130,7 @@
     "files": "PDF, DWG, DXF, STEP, IGES, SolidWorks — up to 50 MB a file."
   },
   "areas": {
-    "eyebrow": "Areas we serve",
+    "eyebrow": "LoCated",
     "title": "The Blue Water region",
     "titleAccent": "and the Thumb",
     "lede": "Based in Port Huron. We quote and deliver across St. Clair, Sanilac, Lapeer and northern Macomb counties — and ship anywhere a print comes from.",
