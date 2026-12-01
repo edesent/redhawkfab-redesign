@@ -15,7 +15,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/:path*",
-        has: [{ type: "host", value: "edit\.redhawkfab\.com" }],
+        has: [{ type: "host", value: "edit\\.redhawkfab\\.com" }],
         destination: "https://www.redhawkfab.com/edit",
         permanent: false,
       },
