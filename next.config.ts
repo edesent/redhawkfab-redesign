@@ -19,6 +19,8 @@ const nextConfig: NextConfig = {
         destination: "https://www.redhawkfab.com/edit",
         permanent: false,
       },
+      // Retire service-area pages while preserving old inbound links.
+      { source: "/service-areas/:path*", destination: "/", permanent: true },
     ];
   },
 };

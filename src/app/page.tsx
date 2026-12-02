@@ -4,7 +4,6 @@ import { Capabilities } from "@/components/Capabilities";
 import { Mission } from "@/components/Mission";
 import { Industries } from "@/components/Industries";
 import { Process } from "@/components/Process";
-import { Areas } from "@/components/Areas";
 import { Quote } from "@/components/Quote";
 import { Footer } from "@/components/Footer";
 import { Schema } from "@/components/Schema";
@@ -19,7 +18,6 @@ export default function Home() {
         <Industries />
         <Mission />
         <Process />
-        <Areas />
         <Quote />
       </main>
       <Footer />

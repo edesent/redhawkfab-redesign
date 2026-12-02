@@ -78,8 +78,8 @@
     "lede": "View our work below specified for each industry we work in so you can actually see what the items will go toward when it comes to building America!",
     "items": [
       {
-        "name": "Automation",
-        "blurb": "Frames, guarding, mounts and fixtures for automated cells."
+        "name": "Automotive",
+        "blurb": "Frames, bases, fixtures, tooling & OEM components, production runs."
       },
       {
         "name": "Energy",
@@ -87,19 +87,19 @@
       },
       {
         "name": "Industrial",
-        "blurb": "Plant and process work — weldments, brackets, structural repair."
+        "blurb": "Plant processing work, brackets, structural bases, platforms & railings."
       },
       {
-        "name": "Prototype",
-        "blurb": "First articles and one-offs for teams who need a part in hand."
+        "name": "Maritime",
+        "blurb": "Structural in-house fab / barges / key companies & watertight welding with testing available."
       },
       {
         "name": "Agriculture",
-        "blurb": "Implements, attachments and repairs that hold up in the field."
+        "blurb": "Heavy equipment, attachments & systems to make work smarter, not harder in the field."
       },
       {
-        "name": "R&D",
-        "blurb": "Iterative builds for engineers still figuring out the final design."
+        "name": "R&D / Tech",
+        "blurb": "Tight tolerance components where precision is key."
       }
     ]
   },

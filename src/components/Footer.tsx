@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { SITE } from "@/data/site";
-import { AREAS } from "@/data/areas";
 import { text } from "@/content";
 import { Email } from "./Email";
 
@@ -9,7 +8,7 @@ export function Footer() {
     <footer className="relative bg-steel-900">
       <div className="hazard" aria-hidden="true" />
       <div className="wrap py-16 md:py-20">
-        <div className="grid gap-12 lg:grid-cols-[1.2fr_1fr_1fr]">
+        <div className="grid gap-12 lg:grid-cols-[1.2fr_1fr]">
           <div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/logo-lift.png" alt={SITE.name} width={1024} height={932} className="h-44 w-auto md:h-52" />
@@ -22,16 +21,8 @@ export function Footer() {
             <p className="mt-2 text-steel-300">{SITE.addressDisplay}</p>
             <p className="label mt-8 mb-3">Site</p>
             <ul className="grid grid-cols-2 gap-y-2 text-steel-300">
-              {[["/#capabilities", "Capabilities"], ["/#industries", "Industries"], ["/#process", "Process"], ["/#about", "About"], ["/service-areas", "Service areas"], ["/#quote", "Request a quote"]].map(([h, l]) => (
+              {[["/#capabilities", "Capabilities"], ["/#industries", "Industries"], ["/#process", "Process"], ["/#about", "About"], ["/#quote", "Request a quote"]].map(([h, l]) => (
                 <li key={h}><Link href={h} className="hover:text-white">{l}</Link></li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <p className="label mb-4">Where we work</p>
-            <ul className="columns-2 gap-6 text-[0.9375rem] leading-7 text-steel-400">
-              {AREAS.map((a) => (
-                <li key={a.slug}><Link href={`/service-areas/${a.slug}`} className="hover:text-white">{a.name}</Link></li>
               ))}
             </ul>
           </div>

@@ -14,8 +14,8 @@ export const SITE = {
   phoneDisplay: "(586) 675-5982",
   phoneE164: "+15866755982",
   /** Split so the address never appears assembled in the HTML. */
-  emailUser: "FabWithRedHawk",
-  emailDomain: "gmail.com",
+  emailUser: "Jones",
+  emailDomain: "RedHawkFab.com",
   address: { locality: "Port Huron", region: "MI", country: "USA" },
   addressDisplay: "Port Huron, MI, USA",
   /** Index 0 = Sunday, to line up with Date#getDay(). */
