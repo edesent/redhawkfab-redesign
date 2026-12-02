@@ -38,7 +38,7 @@ export default async function AreaPage({ params }: { params: Promise<Params> }) 
       <Nav />
       <main id="main">
         <section className="relative isolate overflow-hidden bg-ink pt-40 pb-20 md:pt-48 md:pb-28">
-          <Image src={a.image} alt="" fill priority sizes="100vw" className="object-cover opacity-45" />
+          <Image src={a.image.src} alt="" fill priority sizes="100vw" style={{ objectPosition: a.image.position }} className="object-cover opacity-45" />
           <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/75 to-ink/20" aria-hidden="true" />
           <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-ink to-transparent" aria-hidden="true" />
           <div className="wrap relative">

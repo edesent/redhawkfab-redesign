@@ -1,16 +1,7 @@
 import Image from "next/image";
 import { copy, text } from "@/content";
+import { MEDIA } from "@/content/media";
 import { SectionHead } from "./SectionHead";
-
-/** One per industries.items in copy.json, same order — so renaming one keeps its photo. */
-const IMG = [
-  "/industries/automation.jpg",
-  "/industries/energy.jpg",
-  "/industries/industrial.jpg",
-  "/industries/prototype.jpg",
-  "/industries/agriculture.jpg",
-  "/industries/rd.jpg",
-];
 
 export function Industries() {
   return (
@@ -20,7 +11,7 @@ export function Industries() {
         <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {copy.industries.items.map((_, i) => (
             <article key={i} className={`reveal reveal-d${(i % 3) + 1} group relative aspect-[4/3] overflow-hidden`}>
-              <Image src={IMG[i]} alt="" fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
+              <Image src={MEDIA.industries[i].src} alt="" fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" style={{ objectPosition: MEDIA.industries[i].position }} className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
               <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/10" aria-hidden="true" />
               <div className="absolute inset-x-0 bottom-0 p-6">
                 <span className="label text-red">{String(i + 1).padStart(2, "0")}</span>
