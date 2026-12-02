@@ -4,12 +4,12 @@ import { SectionHead } from "./SectionHead";
 
 /** One per industries.items in copy.json, same order — so renaming one keeps its photo. */
 const IMG = [
-  "/industries/automation.jpg",
-  "/industries/energy.jpg",
-  "/industries/industrial.jpg",
-  "/industries/prototype.jpg",
-  "/industries/agriculture.jpg",
-  "/industries/rd.jpg",
+  "/industries/automation.jpg?v=cd58b817",
+  "/industries/energy.jpg?v=cd58b817",
+  "/industries/industrial.jpg?v=cd58b817",
+  "/industries/prototype.jpg?v=cd58b817",
+  "/industries/agriculture.jpg?v=cd58b817",
+  "/industries/rd.jpg?v=cd58b817",
 ];
 
 export function Industries() {
