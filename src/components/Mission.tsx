@@ -23,7 +23,7 @@ export function Mission() {
           </div>
         </div>
         <div className="reveal reveal-d2 relative aspect-[3/4] max-h-[640px] w-full overflow-hidden lg:justify-self-end lg:w-[440px]">
-          <Image src="/sofreashandsocleanclean.png" alt="RedHawk Fab welder at the bench, arc lit" fill sizes="(min-width: 1024px) 440px, 100vw" className="object-cover" />
+          <Image src="/welder-at-the-bench.png" alt="RedHawk Fab welder at the bench, arc lit" fill sizes="(min-width: 1024px) 440px, 100vw" className="object-cover" />
           <div className="absolute inset-0 shadow-[inset_0_0_0_1px_rgba(233,235,238,0.14)]" aria-hidden="true" />
           <div className="hazard absolute inset-x-0 bottom-0" aria-hidden="true" />
         </div>
