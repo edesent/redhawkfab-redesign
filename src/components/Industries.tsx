@@ -42,11 +42,11 @@ export function Industries() {
                 <span className="label text-red">{String(i + 1).padStart(2, "0")}</span>
                 <h3
                   className="display display-md mt-1 !text-[2.25rem] text-chrome"
-                  {...text("industries.items." + i + ".name")}
+                  {...text(`industries.items.${i}.name`)}
                 />
                 <p
                   className="copy mt-2 max-w-[36ch] text-steel-300 opacity-0 transition-all duration-300 group-hover:opacity-100 lg:translate-y-2 lg:group-hover:translate-y-0"
-                  {...text("industries.items." + i + ".blurb")}
+                  {...text(`industries.items.${i}.blurb`)}
                 />
               </div>
               <span
