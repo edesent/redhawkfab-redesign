@@ -12,7 +12,7 @@ export const INDUSTRY_GALLERIES: IndustryGallery[] = [
   { slug: "energy", name: "Energy", images: images("energy", 5).filter((image) => !image.endsWith("/energy-04.jpg")) },
   { slug: "industrial", name: "Industrial", images: [...images("industrial", 13).filter((image) => !image.endsWith("/industrial-11.jpg")), "/industries/industrial-v2.jpg"] },
   { slug: "maritime", name: "Maritime", images: images("agriculture", 3) },
-  { slug: "agriculture", name: "AERO / DEFENSE", images: [] },
+  { slug: "agriculture", name: "AERO / DEFENSE", images: ["/industry-gallery/49000947-3974-46A9-A165-9E74B5F96393.png"] },
   { slug: "research-tech", name: "R&D / Tech", images: images("research-tech", 3) },
 ];
 
