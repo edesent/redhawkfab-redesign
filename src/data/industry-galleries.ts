@@ -11,8 +11,8 @@ export const INDUSTRY_GALLERIES: IndustryGallery[] = [
   { slug: "automotive", name: "Automotive", images: images("automotive", 10) },
   { slug: "energy", name: "Energy", images: images("energy", 5).filter((image) => !image.endsWith("/energy-04.jpg")) },
   { slug: "industrial", name: "Industrial", images: [...images("industrial", 13).filter((image) => !image.endsWith("/industrial-11.jpg")), "/industries/industrial-v2.jpg"] },
-  { slug: "maritime", name: "Maritime", images: [] },
-  { slug: "agriculture", name: "Agriculture", images: images("agriculture", 3) },
+  { slug: "maritime", name: "Maritime", images: images("agriculture", 3) },
+  { slug: "agriculture", name: "AREO/DEFENSE", images: [] },
   { slug: "research-tech", name: "R&D / Tech", images: images("research-tech", 3) },
 ];
 
