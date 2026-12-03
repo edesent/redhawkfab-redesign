@@ -7,8 +7,8 @@ const IMG = [
   "/industries/automation-v2.jpg",
   "/industries/rd-v2.jpg",
   "/industry-gallery/industrial-06.jpg",
-  "/industries/prototype-v2.jpg",
   "/industries/agriculture-v2.jpg",
+  "/industries/prototype-v2.jpg",
   "/industries/energy-v2.jpg",
 ];
 
